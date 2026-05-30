@@ -8,6 +8,7 @@
 # Build output
 build.bat
 .build
+test_concurrent.bat
 
 # Temp / download
 /download/
